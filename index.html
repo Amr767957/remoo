@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Special Gift For Reemo</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #100006, #500018, #170009);
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+h1 {
+  color: #ffb6c9;
+  font-size: 34px;
+  text-shadow: 0 0 15px #ff174d;
+}
+
+.subtitle {
+  color: #ffd1dc;
+  font-size: 18px;
+  margin: 15px;
+}
+
+input {
+  padding: 15px;
+  width: 250px;
+  border-radius: 30px;
+  border: 1px solid pink;
+  background: #24000e;
+  color: white;
+  text-align: center;
+  font-size: 17px;
+  outline: none;
+  margin: 15px;
+}
+
+button {
+  background: linear-gradient(45deg, #b00035, #ff174d);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 35px;
+  font-size: 17px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff174d;
+}
+
+#error {
+  color: pink;
+}
+
+#gift {
+  display: none;
+}
+
+.message {
+  color: #ffe0e8;
+  font-size: 20px;
+  line-height: 2;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.rose {
+  font-size: 55px;
+  margin: 20px;
+}
+
+.heart {
+  position: fixed;
+  top: -40px;
+  pointer-events: none;
+  animation: fall linear forwards;
+  z-index: 10;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.glow {
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff174d; }
+  to { text-shadow: 0 0 30px #ff8aa9; }
+}
+
+.reemo-photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgb(248, 238, 239);
+  box-shadow: 0 0 25px #ff174d;
+  margin: 15px;
+}
+
+.youtube-button {
+  background: #ff0033;
+  border: none;
+  border-radius: 9px;
+  padding: 7px 12px;
+  font-size: 22px;
+  line-height: 1;
+  margin: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff174d;
+}
+
+#youtubePlayer {
+  position: fixed;
+  width: 200px;
+  height: 113px;
+  opacity: 0;
+  pointer-events: none;
+  left: 0;
+  bottom: 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="lock">
+
+  <div class="rose">🌹</div>
+
+  <h1 class="glow">A Special Gift For Your Eyes ❤️</h1>
+
+  <p class="subtitle">
+    Something beautiful is waiting for you...
+  </p>
+
+  <input
+    type="password"
+    id="password"
+    placeholder="Enter Your Password"
+  >
+
+  <button onclick="unlock()">
+    Unlock Your Gift ❤️
+  </button>
+
+  <p id="error"></p>
+
+</div>
+
+<div class="container" id="gift">
+
+  <h1 class="glow">
+    Happy Birthday, Reemo ❤️
+  </h1>
+
+  <img
+    src="images/images/remo.jpg"
+    class="reemo-photo"
+    alt="Reemo"
+  >
+
+  
+
+  <p class="message">
+
+  Happy Birthday Remo🎈
+
+  <br><br>
+
+  El youm da mesh yom 3ady, da yom etweledet feeh wa7da leha makan mokhtalef awy 3andy.
+
+  <br><br>
+
+  Mesh 3aref awsef elly gowaya bel kalam, bas 3aref en fe nas betedkhol 7ayatena w betseeb feha tafaseel 3omrna manensaha.
+
+  <br><br>
+
+  Ba7eb de7ketek, 3yoneky, tare2et kalamek, w kol el tafaseel el soghayara elly momken enti matakhodish balek menha.
+
+  <br><br>
+
+  Momken enti mat3rafish ad eh tafaseel soghayara mennek betefdal fel bal, w ad eh mawakef basita bet3melyha momken tefdal fakra ma3aya le fatra taweela.
+
+  <br><br>
+
+  Fe 7agat kteer 7elwa fakerha, men de7ka le kalma le wa2t 7ases eny kont mabsoot feeh bas 3ashan konty mawgooda.
+
+  <br><br>
+
+  Batmanna el sana el gededa teb2a malyana far7a, ra7et bal, naga7, w kol 7aga 7elwa betetmannyha.
+
+  <br><br>
+
+  Yareit tefdaly dayman beted7aky, w 3yoneky dayman lam3a, w tefdaly mabsota w merta7a.
+
+  <br><br>
+
+  W law kan 3andy omneya leeki fel sana el gededa, fa heya en el donia teb2a hanena 3aleeki, w matshofish gheir el far7a, w tefdaly dayman 7assa enek mosta7e2a kol 7ob w kheir w sa3ada fel donia.
+
+  <br><br>
+
+  Enti testahly kol el 7agat el 7elwa fel donia, w aktar men keda kaman.
+
+  <br><br>
+
+  W mahma el ayam etghayaret, hatfdaly wa7da men el nas elly leehom tafaseel gamila mesh betetnese.
+
+  <br><br>
+
+  Kol sana wenty gameela
+
+  <br><br>
+
+  Kol sana wenty agmal w atyab alb fel donia ya 7abiby ♥️♥️♥️♥️
+
+  <br><br>
+
+  <span style="display:block;text-align:center;font-size:25px;">
+    Ba7ebek ❣️
+  </span>
+
+</p>
+
+  <button
+  class="youtube-button"
+  onclick="window.open('https://www.youtube.com/watch?v=r0Xh7hxru0M&t=43s', '_blank')"
+  aria-label="Play birthday song"
+>
+  ▶
+</button>
+
+  <div id="youtubePlayer"></div>
+
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<script>
+
+let player = null;
+let apiReady = false;
+let unlocked = false;
+
+function onYouTubeIframeAPIReady() {
+  apiReady = true;
+
+  if (unlocked) {
+    createPlayer();
+  }
+}
+
+function createPlayer() {
+  if (!apiReady || player) return;
+
+  player = new YT.Player('youtubePlayer', {
+    height: '113',
+    width: '200',
+    videoId: 'r0Xh7hxru0M',
+    playerVars: {
+      start: 43,
+      playsinline: 1
+    }
+  });
+}
+
+function playSong() {
+  if (player && player.seekTo) {
+    player.seekTo(43, true);
+    player.unMute();
+    player.playVideo();
+  }
+}
+
+function unlock() {
+
+  const correctPassword = "31/12/2006";
+
+  const enteredPassword =
+    document.getElementById("password").value;
+
+  if (enteredPassword === correctPassword) {
+
+    document.getElementById("lock").style.display = "none";
+
+    document.getElementById("gift").style.display = "flex";
+
+    unlocked = true;
+
+    createPlayer();
+
+    setInterval(() => {
+
+      const item = document.createElement("div");
+
+      item.className = "heart";
+
+      item.innerHTML =
+        Math.random() > 0.5 ? "❤️" : "🌹";
+
+      item.style.left = Math.random() * 100 + "vw";
+
+      item.style.fontSize =
+        (20 + Math.random() * 25) + "px";
+
+      item.style.animationDuration =
+        (3 + Math.random() * 3) + "s";
+
+      document.body.appendChild(item);
+
+      setTimeout(() => item.remove(), 6000);
+
+    }, 250);
+
+  } else {
+
+    document.getElementById("error").textContent =
+      "Oops! Wrong Password ❤️";
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
